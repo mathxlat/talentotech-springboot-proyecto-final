@@ -2,7 +2,7 @@
 
 ## Acerca del proyecto
 
-API REST de CRUD de articulos con Spring Boot utilizando el patrón de arquitectura MVC.
+API REST de CRUD de artículos con Spring Boot utilizando el patrón de arquitectura MVC.
 
 ## Tecnologías
 
